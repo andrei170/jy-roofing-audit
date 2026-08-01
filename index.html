@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Digital Presence Audit - J&amp;Y Roofing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2230; --line:#28303d; --ink:#e8edf3; --mut:#8b97a6;
+    --grn:#3fb950; --yel:#d29922; --org:#e08c3b; --red:#f85149; --blu:#4a9eea; --gold:#d4a84b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;letter-spacing:-.01em;line-height:1.14}
+  .wrap{max-width:940px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)}
+  header{padding:44px 0 30px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 85% 0%,rgba(212,168,75,.10),transparent 55%)}
+  .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:12px}
+  header h1{font-size:clamp(26px,4vw,40px);font-weight:700;margin-bottom:10px}
+  header p{color:var(--mut);font-size:15.5px;max-width:640px}
+  .meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--mut)}
+  .meta b{color:var(--ink)}
+  .hero{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line)}
+  @media(max-width:620px){.hero{grid-template-columns:1fr;gap:20px}}
+  .ring{width:150px;height:150px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:conic-gradient(var(--yel) 0 63%,#232b36 63% 100%);position:relative}
+  .ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--panel)}
+  .ring .g{position:relative;font-family:'Fraunces',serif;font-weight:700;font-size:44px;color:var(--yel);line-height:1}
+  .ring .s{position:relative;font-size:12.5px;color:var(--mut);font-weight:600;margin-top:2px}
+  .hero h2{font-size:22px;margin-bottom:8px}
+  .hero p{color:var(--mut);font-size:15px}
+  .verdict{background:var(--panel2);border-left:3px solid var(--yel);border-radius:9px;padding:14px 16px;margin-top:14px;font-size:14.5px}
+  .verdict b{color:var(--yel)}
+  section{padding:36px 0;border-bottom:1px solid var(--line)}
+  .sh{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:16px}
+  h2.big{font-size:24px;font-weight:700;margin-bottom:6px}
+  .cat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:12px}
+  .cat .top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:9px}
+  .cat .nm{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15.5px}
+  .cat .nm iconify-icon{font-size:20px;color:var(--blu)}
+  .cat .sc{font-family:'Fraunces',serif;font-weight:700;font-size:19px;flex-shrink:0}
+  .bar{height:8px;border-radius:5px;background:#232b36;overflow:hidden}
+  .bar span{display:block;height:100%;border-radius:5px}
+  .cat p{font-size:13.5px;color:var(--mut);margin-top:10px}
+  .cat p b{color:var(--ink)}
+  .gA{color:var(--grn)}.gB{color:var(--blu)}.gC{color:var(--yel)}.gD{color:var(--org)}.gF{color:var(--red)}
+  .fA{background:var(--grn)}.fB{background:var(--blu)}.fC{background:var(--yel)}.fD{background:var(--org)}.fF{background:var(--red)}
+  .flags{display:grid;gap:11px}
+  .flag{display:flex;gap:12px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;padding:15px 17px}
+  .flag.warn{border-left-color:var(--org)}
+  .flag iconify-icon{font-size:22px;color:var(--red);flex-shrink:0;margin-top:1px}
+  .flag.warn iconify-icon{color:var(--org)}
+  .flag h4{font-size:14.5px;font-family:'Inter',sans-serif;font-weight:800;margin-bottom:3px}
+  .flag p{font-size:13.5px;color:var(--mut)}
+  .money{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .money .row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center}
+  @media(max-width:620px){.money .row{grid-template-columns:1fr 1fr}}
+  .money .m .n{font-family:'Fraunces',serif;font-weight:700;font-size:26px;color:var(--gold)}
+  .money .m .l{font-size:12px;color:var(--mut);margin-top:5px}
+  .money .calc{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+  .money .calc b{color:var(--ink)}
+  .money .big{font-family:'Fraunces',serif;font-weight:700;font-size:24px;color:var(--grn);margin-top:6px}
+  .road{display:grid;gap:12px}
+  .rd{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+  .rd .num{width:32px;height:32px;border-radius:8px;background:var(--panel2);color:var(--gold);font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .rd h4{font-size:14.5px;font-family:'Inter',sans-serif;font-weight:800;margin-bottom:3px}
+  .rd p{font-size:13.5px;color:var(--mut)}
+  .cta{text-align:center;border-bottom:none;background:radial-gradient(circle at 50% 100%,rgba(212,168,75,.12),transparent 60%)}
+  .cta h2{font-size:28px;margin-bottom:12px}
+  .cta p{color:var(--mut);max-width:520px;margin:0 auto 22px}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(90deg,var(--gold),#b8922e);color:#1a1405;font-weight:800;font-size:16px;padding:15px 28px;border-radius:11px;text-decoration:none}
+  footer{padding:26px 0;text-align:center;color:var(--mut);font-size:12.5px}
+  .disc{font-size:11.5px;color:var(--mut);margin-top:14px;max-width:680px;margin-left:auto;margin-right:auto}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Digital Presence Audit</div>
+    <h1>J&amp;Y Roofing</h1>
+    <p>An honest, graded look at how well your online presence turns Las Vegas homeowners into booked inspections and roofing jobs. Prepared for Josue.</p>
+    <div class="meta">
+      <span>Prepared <b>2026-07-31</b></span>
+      <span>Reviewed <b>jandyroofing.com</b></span>
+      <span>Market <b>Las Vegas, NV</b></span>
+      <span>By <b>AG Consulting</b></span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="ring"><div class="g">C</div><div class="s">63 / 100</div></div>
+    <div>
+      <h2>A sharp site with the tap turned off</h2>
+      <p>You are ahead of most roofers here. The site looks modern, the drone photos and reviews are strong, and you have three services people want. What is missing is the machine that pushes a steady 5 to 10 leads onto your calendar every month instead of leaving it to chance.</p>
+      <div class="verdict"><b>Bottom line:</b> the foundation is good, so this is not a rebuild. It is about turning on lead flow: a front-door inspection offer, paid traffic, faster follow-up, and more reviews. That is where your 5 to 10 leads a month come from.</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sh">The Scorecard - 12 categories</div>
+    <h2 class="big">Where you stand, category by category</h2>
+    <p class="mut" style="margin-bottom:20px">Graded against what a lead-generating roofing business looks like online.</p>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:display-bold"></iconify-icon> Website Design &amp; Modernity</div><div class="sc gB">B+</div></div><div class="bar"><span class="fB" style="width:86%"></span></div><p>Genuinely good. Clean, modern, with before-and-after and drone imagery. <b>You are ahead of most roofers here, so we build on it rather than replace it.</b></p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:camera-bold"></iconify-icon> Visual Proof (photos / drone)</div><div class="sc gB">B</div></div><div class="bar"><span class="fB" style="width:80%"></span></div><p>The drone photography is a real edge and a great trust builder. It should be front and center in ads and on a dedicated inspection page, not just in the gallery.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:target-bold"></iconify-icon> Front-Door Offer</div><div class="sc gD">D</div></div><div class="bar"><span class="fD" style="width:38%"></span></div><p>There is no single, obvious lead magnet. <b>A "free roof inspection" offer is the cheapest way to get a foot on the roof</b>, and it turns your inspection and gutter services into the entry point for full roofing jobs. Right now it is buried.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:widget-add-bold"></iconify-icon> Lead Capture &amp; Booking</div><div class="sc gC">C</div></div><div class="bar"><span class="fC" style="width:56%"></span></div><p>A contact path exists but there is no fast, focused booking form built to convert ad traffic. <b>A dedicated landing page can double the bookings from the same clicks.</b> The demo version is already built for you.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:bolt-bold"></iconify-icon> Speed to Lead</div><div class="sc gF">F</div></div><div class="bar"><span class="fF" style="width:20%"></span></div><p>Roofing leads shop around fast. Whoever calls back first usually books the inspection. With no instant text-back or auto-response, warm leads cool off and call the next roofer.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:magnifer-bold"></iconify-icon> Google / SEO Visibility</div><div class="sc gC">C-</div></div><div class="bar"><span class="fC" style="width:52%"></span></div><p>You are findable by name but not dominating "roof repair Las Vegas" and similar high-intent searches, which is where new customers look.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:shield-star-bold"></iconify-icon> Google Business Profile &amp; Reviews</div><div class="sc gC">C</div></div><div class="bar"><span class="fC" style="width:58%"></span></div><p>You have strong reviews, but a roofer competing in Vegas needs a stream of fresh Google reviews. <b>An automatic review request after every job compounds fast and lifts both ranking and bookings.</b></p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:dollar-minimalistic-bold"></iconify-icon> Paid Advertising</div><div class="sc gF">F</div></div><div class="bar"><span class="fF" style="width:16%"></span></div><p>No visible paid presence. <b>For hitting a specific 5 to 10 leads a month, Google Local Services and search ads are the fastest, most controllable lever there is.</b> This is the main missing piece.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:refresh-bold"></iconify-icon> Follow-up &amp; Nurture</div><div class="sc gF">F</div></div><div class="bar"><span class="fF" style="width:18%"></span></div><p>A homeowner who is not ready today is worth chasing. With no text and email follow-up, quotes that do not close on day one are lost. A simple sequence recovers a chunk of them.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:refresh-circle-bold"></iconify-icon> Retargeting</div><div class="sc gF">F</div></div><div class="bar"><span class="fF" style="width:14%"></span></div><p>Most site visitors leave without calling. Cheap retargeting keeps J&amp;Y in front of them while they decide, for pennies per view.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:chart-2-bold"></iconify-icon> Lead Tracking</div><div class="sc gD">D</div></div><div class="bar"><span class="fD" style="width:34%"></span></div><p>No call tracking or source attribution visible. Before spending on ads, you want to know which channel produced which booked inspection, so budget goes where it works.</p></div>
+
+    <div class="cat"><div class="top"><div class="nm"><iconify-icon icon="solar:diploma-bold"></iconify-icon> Trust &amp; Licensing Signals</div><div class="sc gC">C</div></div><div class="bar"><span class="fC" style="width:54%"></span></div><p>Reviews are good, but there is no license number, insurance, or warranty badge on the site. <b>In Nevada, a visible contractor license and insurance line reassures buyers and wins jobs.</b> Worth adding.</p></div>
+  </section>
+
+  <section>
+    <div class="sh">Red Flags</div>
+    <h2 class="big" style="margin-bottom:18px">The findings capping your lead flow</h2>
+    <div class="flags">
+      <div class="flag"><iconify-icon icon="solar:danger-bold"></iconify-icon><div><h4>No paid engine, so leads are left to chance</h4><p>You have a great site but nothing driving steady traffic to it. Google Local Services and search ads are how you turn "5 to 10 leads a month" from a hope into a dial you control.</p></div></div>
+      <div class="flag"><iconify-icon icon="solar:danger-bold"></iconify-icon><div><h4>Your best offer is buried</h4><p>A free roof inspection with your drone photos is the perfect low-friction way in, and it feeds your repair, replacement and gutter work. It should be the headline, not a menu item.</p></div></div>
+      <div class="flag"><iconify-icon icon="solar:danger-bold"></iconify-icon><div><h4>Slow follow-up loses ready buyers</h4><p>Roofing shoppers call three companies. Without instant text-back and a follow-up sequence, the leads you already earned book with whoever replies first.</p></div></div>
+      <div class="flag warn"><iconify-icon icon="solar:info-circle-bold"></iconify-icon><div><h4>Reviews are not compounding</h4><p>Strong reviews exist but there is no system requesting a new one after every job. A steady review stream lifts your Google ranking and your close rate at once.</p></div></div>
+      <div class="flag warn"><iconify-icon icon="solar:info-circle-bold"></iconify-icon><div><h4>No visible license or insurance</h4><p>Adding your Nevada contractor license number, insurance and any warranty to the site is free trust that helps win the bigger jobs.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sh">The Opportunity</div>
+    <h2 class="big" style="margin-bottom:18px">What turning on lead flow is worth</h2>
+    <div class="money">
+      <div class="row">
+        <div class="m"><div class="n">5 to 10</div><div class="l">Extra leads a month you are open to</div></div>
+        <div class="m"><div class="n">~40%</div><div class="l">Illustrative inspection-to-job close rate</div></div>
+        <div class="m"><div class="n">~$8,000</div><div class="l">Typical roof repair / replacement job value</div></div>
+        <div class="m"><div class="n">1 hr</div><div class="l">Callback window that wins the booking</div></div>
+      </div>
+      <div class="calc">
+        <b>Illustrative math:</b> even the low end, <b>5 extra leads a month</b> booking inspections, at a <b>40% close</b> into paid work at a modest <b>$8,000 average</b>, is roughly:
+        <div class="big">$16,000 / month in extra revenue</div>
+        And that ignores the gutter and inspection jobs that come alongside. These are illustrative benchmarks to size the prize, not guarantees.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sh">The Roadmap</div>
+    <h2 class="big" style="margin-bottom:18px">The plan, in priority order</h2>
+    <div class="road">
+      <div class="rd"><div class="num">1</div><div><h4>Lead-gen landing page (week 1)</h4><p>A focused "free roof inspection" page built to convert ad clicks into booked inspections, with your drone photos front and center. Already built for you as a demo.</p></div></div>
+      <div class="rd"><div class="num">2</div><div><h4>Turn on paid traffic (week 1 to 2)</h4><p>Google Local Services and search ads for high-intent Las Vegas roofing searches, dialed to the 5 to 10 leads a month you want.</p></div></div>
+      <div class="rd"><div class="num">3</div><div><h4>Speed to lead + follow-up (week 2)</h4><p>Instant text-back the moment a lead comes in, plus a text and email sequence so no ready buyer slips away.</p></div></div>
+      <div class="rd"><div class="num">4</div><div><h4>Review engine (week 2 to 3)</h4><p>Automatic review requests after every job so fresh five-star reviews build every month and lift your ranking.</p></div></div>
+      <div class="rd"><div class="num">5</div><div><h4>Track and scale (ongoing)</h4><p>Call tracking and source attribution so every booked inspection ties to a channel, then push spend into what works.</p></div></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Want the lead system built for you?</h2>
+    <p>The landing page is already designed. The ads, follow-up and review engine are the next step. Happy to walk you through it on a quick call.</p>
+    <a class="btn" href="https://calendly.com/ag-copy/call-with-andrei"><iconify-icon icon="solar:calendar-bold"></iconify-icon> Book a time with Andrei</a>
+    <p class="disc">This audit is based on a review of your public website, reviews and business listings as of July 2026. Scores reflect professional judgment against roofing lead-generation best practice. Revenue figures are illustrative benchmarks to size the opportunity, not guarantees of results.</p>
+  </section>
+</div>
+
+<footer>Prepared by Andrei Givero &middot; AG Consulting &middot; Digital Presence Audit for J&amp;Y Roofing</footer>
+</body>
+</html>
